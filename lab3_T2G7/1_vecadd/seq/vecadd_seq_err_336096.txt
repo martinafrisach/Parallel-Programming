@@ -1,0 +1,2 @@
+rm: cannot remove 'vecadd_seq': No such file or directory
+make: *** [Makefile:9: clean] Error 1

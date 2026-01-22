@@ -1,0 +1,5 @@
+rm vecadd_seq
+gcc vecadd_seq.c -o vecadd_seq -O2 -Wall
+Vector size: 10000000
+Elapsed time: 0.031161581 seconds
+Validation passed.

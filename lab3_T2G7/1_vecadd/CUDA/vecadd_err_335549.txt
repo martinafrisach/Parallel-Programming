@@ -1,0 +1,54 @@
+vecadd_CUDA.cu:1: warning: "_POSIX_C_SOURCE" redefined
+ #define _POSIX_C_SOURCE 199309L
+ 
+In file included from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/crt/host_config.h:218,
+                 from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:265: note: this is the location of the previous definition
+ # define _POSIX_C_SOURCE 200809L
+ 
+vecadd_CUDA.cu:1: warning: "_POSIX_C_SOURCE" redefined
+ #define _POSIX_C_SOURCE 199309L
+ 
+In file included from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/crt/host_config.h:218,
+                 from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:265: note: this is the location of the previous definition
+ # define _POSIX_C_SOURCE 200809L
+ 
+vecadd_CUDA.cu:1: warning: "_POSIX_C_SOURCE" redefined
+ #define _POSIX_C_SOURCE 199309L
+ 
+In file included from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/crt/host_config.h:218,
+                 from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:265: note: this is the location of the previous definition
+ # define _POSIX_C_SOURCE 200809L
+ 
+vecadd_CUDA.cu:1: warning: "_POSIX_C_SOURCE" redefined
+ #define _POSIX_C_SOURCE 199309L
+ 
+In file included from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/crt/host_config.h:218,
+                 from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:265: note: this is the location of the previous definition
+ # define _POSIX_C_SOURCE 200809L
+ 
+vecadd_CUDA.cu:1: warning: "_POSIX_C_SOURCE" redefined
+ #define _POSIX_C_SOURCE 199309L
+ 
+In file included from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/crt/host_config.h:218,
+                 from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:265: note: this is the location of the previous definition
+ # define _POSIX_C_SOURCE 200809L
+ 
+vecadd_CUDA.cu:1: warning: "_POSIX_C_SOURCE" redefined
+ #define _POSIX_C_SOURCE 199309L
+ 
+In file included from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/crt/host_config.h:218,
+                 from /prod/cuda-12.6/nvhpc-2024/nvhpc/Linux_x86_64/24.9/cuda/12.6/include/cuda_runtime.h:82,
+                 from <command-line>:
+/usr/include/features.h:265: note: this is the location of the previous definition
+ # define _POSIX_C_SOURCE 200809L
+ 

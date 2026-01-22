@@ -1,0 +1,5 @@
+rm -f vecadd_openACC
+nvc vecadd_openACC.c -o vecadd_openACC -fast -acc=gpu -Minfo=all
+Vector size: 10000000
+Elapsed time: 0.301402397 seconds
+Validation passed.

@@ -1,0 +1,6 @@
+Vector size: 10000000
+Copy A and B Host to Device elapsed time: 7.561696 ms
+Kernel elapsed time: 0.275584 ms
+Copy C Device to Host elapsed time: 9.905216 ms
+Total elapsed time: 17.742496 ms
+Validation passed.
